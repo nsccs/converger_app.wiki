@@ -1,4 +1,4 @@
-# Welcome to the converger_app wiki!
+## # Welcome to the converger_app wiki!
 
 ## These are the basic requirements for the Converger Application.
 
