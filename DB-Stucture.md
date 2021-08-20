@@ -2,7 +2,7 @@
 
 ## User table
 ### Relationships:
--belongs to role
+-belongs to: role
 
 ### Attributes:
 -name
