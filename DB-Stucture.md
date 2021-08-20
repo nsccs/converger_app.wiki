@@ -1,6 +1,6 @@
 # Proposed:
 
-Create User table
+        Create User table
 	Relationships:
 	-belongs to role
 
@@ -9,7 +9,7 @@ Create User table
 	-phone number
 	-email
 
-Create Interview Table
+        Create Interview Table
 	Relationships:
 	-has many users
 	-belongs_to active_shift
@@ -21,7 +21,7 @@ Create Interview Table
 	-start: datetime
 	-end: datetime
 
-Create ActiveShift table
+        Create ActiveShift table
 	Relationships:
 	Belongs to facilitatorShift
 	Belongs to interviewerShift
@@ -30,7 +30,7 @@ Create ActiveShift table
 	-start: datetime
 	-end: datetime
 
-Create Interviewee table
+        Create Interviewee table
 	Relationships:
 	-belongs to user
 	- has many interviews
@@ -39,12 +39,12 @@ Create Interviewee table
 	-Resume: string? Link to pdf?
 	-LinkedIn url:
 
-Create Facilitator table
+        Create Facilitator table
 	Relationships:
 	-belongs_to user
 	-has_many facilitator_shifts
 
-Create FacilitatorShift table
+        Create FacilitatorShift table
 	Relationships:
 	-Belongs to facilitator
 	-Has many active_shifts
@@ -53,7 +53,7 @@ Create FacilitatorShift table
 	-start: datetime
 	-End: datetime
 
-Create Interviewer table
+        Create Interviewer table
 	Relationships:
 	-belongs_to user
 	-has_many interviewer_shifts
