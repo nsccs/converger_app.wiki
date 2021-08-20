@@ -133,3 +133,39 @@ The Interview has been scheduled with your [Zoom] link:
 [Meeting Criteria – For Example the Zoom Number and Password]
 
 Thanks
+
+## Appendix 1.c – Letter to Interviewee Content
+
+(Data in [brackets] are variables and are loaded dynamically by the application)
+
+Hello Interviewee,
+
+This notice is to confirm you have an interview with [Interviewer Name] on [Date] at [Time].
+
+[Facilitator Name] will be playing the role of a Recruiter and will initiate the meeting.
+
+[Meeting Criteria – For Example the Zoom Number and Password]
+
+Try to join 5 min before the time begins. Once you and your interviewer are present I will turn control of the Zoom session over to the interviewer and log out. 
+
+Good Luck
+
+## Appendix 2 – Wrap-Up Questionnaire
+
+Hello [Interviewer],
+
+Thanks Again for Volunteering.
+
+I would like to ask you for one last contribution to this effort. Now that you have interviewed one or more of our students, I would like you to answer these questions about the experience.
+
+1) Overall, did the student(s) you interviewed seem ready for the work force? (Another way to look at this is: If you had a job requiring their skills would you be willing to hire them?)
+
+2) Was there anything significant that you found was missing in the student(s) training that would make them less marketable?
+
+3) Was there anything significant that you found that was positive, perhaps unexpected, in the student(s) training that would make them more marketable?
+
+4) Did you enjoy the process? I am hoping in the future you will volunteer again, so if there is something I can do to make the experience more enjoyable for our interviewers I would like to know what it is.
+
+
+Thanks Again
+
